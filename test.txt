@@ -1,3 +1,5 @@
 This  is feature 's commit!
 
 We continue with #2
+
+3rd line
